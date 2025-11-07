@@ -1,0 +1,252 @@
+.navbar {
+    width: 100%;
+    height: fit-content;
+}
+.for_title {
+    width: fit-content;
+    height: fit-content;
+}
+.menu {
+    width: fit-content;
+    height: fit-content;
+}
+.for_title img {
+    height: 50px;
+}
+.navs_ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.navs_ul li {
+    font-weight: 600;
+}
+.sneaky {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.sneaky li {
+    font-size: 25px;
+}
+.first_page {
+    width: 100%;
+    height: 700px;
+}
+.half_page {
+    width: calc(50% - 24px);
+    height: 100%;
+    background-image: url(images/photo-1481437156560-3205f6a55735.jpg);
+    background-size: cover;
+
+}
+.otherhalf_page {
+    width: calc(50% - 24px);
+    height: 100%;
+}
+.content {
+    width: fit-content;
+    height: fit-content;
+    color: white;
+}
+.content h1 {
+    font-size: 60px;
+}
+.content button {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 2px;
+    padding: 11px 35px;
+}
+.content p {
+    margin: 25px 0;
+}
+.box1 {
+    width: calc(50% - 24px);
+    height: calc(50% - 24px);
+    background-image: url(images/photo-1483985988355-763728e1935b.jpg);
+    background-size: cover ;
+    background-position: 50% 50%;
+    color: white;
+}
+.box2 {
+    width: calc(50% - 24px);
+    height: calc(50% - 24px);
+    background-image: url(images/box2.jpg);
+    background-size: cover ;
+    background-position: 50% 50%;
+    color: white;
+}
+.box3 {
+    width: calc(50% - 24px);
+    height: calc(50% - 24px);
+    background-image: url(images/box3.jpg);
+    background-size: cover ;
+    background-position: 50% 50%;
+    color: white;
+}
+.box4 {
+    width: calc(50% - 24px);
+    height: calc(50% - 24px);
+    background-image: url(images/box4.jpg);
+    background-size: cover ;
+    background-position: 50% 50%;
+    color: white;
+}
+.sec_page {
+    width: 100%;
+    height: 800px;
+}
+.for_borring {
+    width: 100%;
+    height: 15%;
+}
+/* .for_box {
+    border: 1px solid;
+    width: 100%;
+    height: 80%;
+} */
+/* .boxs {
+    width: calc(33.3% - 32px);
+    height: 100%;
+}
+.left_arrow {
+    width: 20%;
+    height: 100%;
+}
+.right_arrow {
+    width: 20%;
+    height: 100%;
+}
+.for_content {
+    width: 80%;
+    height: 100%;
+}
+.square {
+    border: 1px solid green;
+    width: 70px;
+    height: 70px;
+    border-radius: 3px;
+}
+.square i {
+    font-size: 25px;
+}
+.for_img {
+    width: 100%;
+    height: 80%;
+}
+.otziv {
+    width: 100%;
+    height: calc(20% - 16px);
+}
+.cena {
+    width: fit-content;
+    height:fit-content;
+}
+.stars {
+    width: fit-content;
+    height: fit-content;
+}
+.cena h5 {
+    margin: 0;
+}
+.cena p {
+    color: rgb(165, 164, 164);
+    margin: 0;
+}
+.otziv1 {
+    width: 100%;
+    height: calc(20% - 16px);
+}
+.for_img1 {
+    width: 100%;
+    height: 80%;
+}
+.for_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+.for_img1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+.for_content1 {
+    width: 100%;
+    height: 100%;
+} */
+.left_arrow {
+    width: 7%;
+    height: 100%;
+}
+.for_box {
+    width: 100%;
+    height: 100%;
+}
+.right_arrow {
+    width: 7%;
+    height: 100%;
+}
+.for_boxs {
+    width: 86%;
+    height: 100%;
+}
+.for_arrow {
+    border: 1px solid green;
+    border-radius: 3px;
+    width: 80px;
+    height: 80px;
+}
+.for_arrow i {
+    font-size: 25px;
+}
+.nowbox {
+    width: 100%;
+    height: 85%;
+}
+.boxs1 {
+    width: 33%;
+    height: 100%;
+}
+.boxs2 {
+    width: 33%;
+    height: 100%;
+}
+.boxs3 {
+    width: 33%;
+    height: 100%;
+}
+.for_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+.for_img {
+    width: 100%;
+    height: 80%;
+}
+.otziv {
+    width: 100%;
+    height: calc(20% - 16px);
+}
+.cena {
+    width: fit-content;
+    height:fit-content;
+}
+.stars {
+    width: fit-content;
+    height: fit-content;
+}
+.cena p {
+    color: rgb(165, 164, 164);
+    margin: 0;
+}
+.otziv1 {
+    width: 100%;
+    height: calc(20% - 16px);
+}

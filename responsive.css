@@ -1,0 +1,247 @@
+@media (max-width:1400px) {
+    .box1 , 
+    .box2 , 
+    .box3 , 
+    .box4 {
+        width: calc(50% - 12px);
+        height: calc(50% - 12px);
+    }
+    .half_page {
+        width: calc(50% - 12px);
+    }
+    .otherhalf_page {
+        width: calc(50% - 12px);
+    }
+    .sec_page {
+        height: 700px;
+    }
+    .for_arrow {
+        width: 70px;
+        height: 70px;
+    }
+}
+@media (max-width:1200px) {
+    .first_page {
+        height: 600px;
+    }
+    .content h1 {
+        font-size: 50px;
+    }
+    .content p {
+        margin: 20px 0;
+    }
+    .for_arrow {
+        width: 65px;
+        height: 65px;
+    }
+    .sec_page {
+        height: 650px;
+    }
+    .nowbox {
+        height: 83%;
+    }
+    .for_borring {
+        height: 18%;
+    }
+    .stars i {
+        font-size: 14px;
+    }
+    .otziv h5 {
+        font-size: 18px;
+    }
+    .otziv p {
+        font-size: 14px;
+    }
+}
+@media (max-width:992px) {
+    .for_title img {
+        height: 40px;
+    }
+    .for_title h2 {
+        font-size: 25px;
+        margin: 0;
+    }
+    .first_page {
+        height: 1000px;
+    }
+    .navs_ul li {
+        font-size: 15px;
+    }
+    .half_page {
+        width: 100%;
+        height: calc(50% - 12px);
+    }
+    .otherhalf_page {
+        height: calc(50% - 12px);
+        width: 100%;
+    }
+    .boxs1 {
+        display: none;
+    }
+    .boxs2 {
+        width: 50%;
+    }
+    .boxs3 {
+        width: 50%;
+    }
+    .for_arrow i {
+        font-size: 20px;
+    }
+    .for_arrow {
+        width: 55px;
+        height: 55px;
+    }
+}
+@media (max-width:768px) {
+    .for_title img {
+        height: 35px;
+    }
+    .for_title h2 {
+        font-size: 25px;
+    }
+    .navs_ul li {
+        font-size: 15px;
+    }   
+    .box1 , 
+    .box2 , 
+    .box3 , 
+    .box4 {
+        width: 100%;
+        height: calc(25% - 18px);
+    }
+    .half_page {
+        width: 100%;
+        height: calc(30% - 12px);
+    }
+    .otherhalf_page {
+        height: calc(70% - 12px);
+        width: 100%;
+    }
+    .first_page {
+        height: 1500px;
+    }
+    .content h1 {
+        font-size: 40px;
+    }
+    .content p {
+        font-size: 15px;
+    }
+    .content button {
+        padding: 9px 30px;
+    }
+    .boxs2 {
+        display: none;
+    }
+    .boxs3 {
+        width: 100%;
+    }
+    .for_borring h1 {
+        font-size: 29px;
+    }
+    .for_borring p {
+        font-size: 14px;
+    }
+    .for_arrow {
+        width: 45px;
+        height: 45px;
+    }
+    .for_arrow i {
+        font-size: 14px;
+    }
+}
+@media (max-width:576px) {
+    .for_title img {
+        height: 30px;
+    }
+    .for_title h2 {
+        font-size: 22px;
+    }
+    .navs_ul li {
+        font-size: 15px;
+    }   
+    .sneaky li {
+        font-size: 20px;
+    }
+    .content h1 {
+        font-size: 30px;
+    }
+    .content p {
+        font-size: 14px;
+    }
+    .content button {
+        padding: 7px 25px;
+    }
+    .sec_page {
+        height: 550px;
+    }
+    .for_borring h1 {
+        font-size: 25px;
+    }
+    .for_borring p {
+        font-size: 12px;
+    }
+    .for_arrow {
+        width: 45px;
+        height: 100px;
+    }
+    .stars i {
+        font-size: 13px;
+    }
+    .otziv h5 {
+        font-size: 16px;
+    }
+    .otziv p {
+        font-size: 13px;
+    }
+}
+@media (max-width:425px) {
+    .for_title img {
+        height: 25px;
+    }
+    .for_title h2 {
+        font-size: 22px;
+    }
+    .navs_ul li {
+        font-size: 15px;
+    }   
+    .sneaky li {
+        font-size: 20px;
+    }
+    .first_page {
+        height: 1300px ;
+    }
+    .half_page {
+        width: 100%;
+        height: calc(25% - 12px);
+    }
+    .otherhalf_page {
+        height: calc(75% - 12px);
+        width: 100%;
+    }
+    .content h1 {
+        font-size: 25px;
+    }
+    .content p {
+        font-size: 13px;
+        margin: 15px 0;
+    }
+    .content button {
+        padding: 6px 20px;
+        font-size: 14px;
+    }
+    .for_borring h1 {
+        font-size: 20px;
+    }
+    .for_borring p {
+        font-size: 11px;
+    }
+    .for_borring {
+        height: 15%;
+    }
+    .nowbox {
+        height: 85%;
+    }
+    .sec_page {
+        height: 500px;
+    }
+}
